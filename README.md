@@ -130,3 +130,7 @@ We read the tool names and limits from the PostNext MCP server on 30 December 20
 ## About
 
 This repo is kept by [LeverCrew](https://www.levercrew.com/), an AI marketing agency for sales and marketing teams, based in Barcelona and Madrid. We make [content with AI](https://www.levercrew.com/ai-content/) this way. One of our founders runs PostNext. LeverCrew is not part of Anthropic. Contact: info@levercrew.com
+
+## Licence
+
+Free to use, change and share, also at work: [MIT licence](LICENSE). Product names and trademarks belong to their owners.

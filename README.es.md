@@ -109,3 +109,7 @@ Son los límites del servidor MCP de PostNext el 30 de diciembre de 2026.
 ## Quién lo mantiene
 
 [LeverCrew](https://www.levercrew.com/es/), una agencia de marketing con IA para equipos de ventas y marketing, en Barcelona y Madrid. Así hacemos [contenido con IA](https://www.levercrew.com/es/contenido-ia/). Uno de nuestros fundadores dirige PostNext. LeverCrew no forma parte de Anthropic. Contacto: info@levercrew.com
+
+## Licencia
+
+Puedes usarlo, cambiarlo y compartirlo gratis, también en el trabajo: [licencia MIT](LICENSE). Los nombres de productos y las marcas son de sus propietarios.
