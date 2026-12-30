@@ -1,0 +1,6 @@
+day,time,network,buyer_question,format,point,proof_file,status
+Mon,09:00,linkedin,How do I choose box sizes for my shop?,carousel,40 products needed only 4 box sizes,article.txt,plan
+Tue,09:00,instagram,How do I choose box sizes for my shop?,carousel,Measure your ten best sellers first,article.txt,plan
+Wed,12:30,threads,Can I try before I order 50 boxes?,text,Free samples of up to 3 sizes for registered businesses,brand-brief.md,plan
+Thu,09:00,x,Do I need tape?,image,The base locks without tape on the bottom,brand-brief.md,plan
+Fri,10:00,instagram,Inside or outside measurements?,carousel,Cardboard takes 3 to 6 mm on each side,article.txt,plan
