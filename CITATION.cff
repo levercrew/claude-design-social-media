@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Claude Design to social media: make carousels with Claude and schedule them with the PostNext MCP"
+type: software
+authors:
+  - name: "LeverCrew"
+    website: "https://www.levercrew.com/"
+date-released: "2026-12-30"
+url: "https://www.levercrew.com/blog/automate-social-media-with-claude/"
+repository-code: "https://github.com/levercrew/claude-design-social-media"
+keywords:
+  - Claude Design
+  - social media automation
+  - MCP server
+  - Instagram carousel
